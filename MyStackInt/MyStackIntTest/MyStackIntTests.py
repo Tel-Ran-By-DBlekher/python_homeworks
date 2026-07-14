@@ -142,13 +142,10 @@ def test_stack_with_duplicate_max_values():
     stack.push(3)
 
     assert stack.max() == 10
-
-    assert stack.pop() == 3
-    assert stack.max() == 10
-
-    assert stack.pop() == 10
-    assert stack.max() == 10
-
+    assert stack.pop() == 3  #
+    assert stack.max() == 10 #
+    assert stack.pop() == 10 #
+    assert stack.max() == 10 #!
     assert stack.pop() == 10
     assert stack.max() == 5
 
